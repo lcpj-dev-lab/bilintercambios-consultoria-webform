@@ -1,0 +1,9 @@
+# Logs
+error_log
+*.log
+
+# Configurações sensíveis
+conf.php
+
+# VS Code
+.vscode/
